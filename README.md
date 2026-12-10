@@ -1,6 +1,6 @@
 # Zhaniya — Student Portfolio
 
-**Live website: [https://masimba249.github.io/Zhaniya.github.io/](https://masimba249.github.io/Zhaniya.github.io/)**
+**Live website: [https://sszhaniya.github.io/](https://sszhaniya.github.io/)**
 
 A personal portfolio site for Zhaniya, a high school student, showcasing academics, awards, projects, leadership and volunteering.
 
