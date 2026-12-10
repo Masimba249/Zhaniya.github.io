@@ -2,7 +2,7 @@
 
 **Live website: [https://sszhaniya.github.io/](https://sszhaniya.github.io/)**
 
-A personal portfolio site for Zhaniya, a high school student, showcasing academics, awards, projects, leadership and volunteering.
+A personal portfolio site for Zhaniya, a high school student, showcasing academics, awards, projects, leadership and volunteering in IT and tech. 
 
 ## Sections
 
